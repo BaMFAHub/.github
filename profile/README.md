@@ -2,7 +2,7 @@
 
 **Bayesian Material Flow Analysis**
 
-A shared research software hub for Bayesian material flow analysis (BaMFA), bringing together case study implementations, methodological developments and user documentation.
+BaMFAHub provides research software, methodological extensions, and user documentation for Bayesian material flow analysis (BaMFA).
 
 ## Case studies
 
